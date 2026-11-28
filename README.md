@@ -140,14 +140,6 @@ Key Capabilities at a Glance
 
 📄 Offline PDF Export: Easily export clean, printable PDF documents for offline travel.
 
-| Capability | Description |
-
-
-
-
-
-
-| **📄 Offline PDF Export** | Easily export clean, printable PDF documents for offline travel. |
 
 How to Install Node.js & JavaScript Runtime
 To run and develop the JavaScript codebase locally, install Node.js (which includes npm, the Node package manager):
