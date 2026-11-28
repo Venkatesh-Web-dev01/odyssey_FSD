@@ -144,7 +144,7 @@ Key Capabilities at a Glance
 
 
 
-| **💬 Conversational Assistant** | In-app AI chat for quick plan adjustments and local insights. |
+
 | **💰 Budget Tracking** | Clear breakdown of estimated costs (stay, travel, food, events). |
 | **📅 Google Calendar Sync** | One-click integration to sync itineraries directly with personal schedules. |
 | **📄 Offline PDF Export** | Easily export clean, printable PDF documents for offline travel. |
