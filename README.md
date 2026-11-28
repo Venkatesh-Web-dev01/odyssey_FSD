@@ -143,7 +143,7 @@ Key Capabilities at a Glance
 | Capability | Description |
 
 
-| **🗺️ Map Route Visualization** | Visual route calculation and pin placement for daily activities. |
+
 | **💬 Conversational Assistant** | In-app AI chat for quick plan adjustments and local insights. |
 | **💰 Budget Tracking** | Clear breakdown of estimated costs (stay, travel, food, events). |
 | **📅 Google Calendar Sync** | One-click integration to sync itineraries directly with personal schedules. |
