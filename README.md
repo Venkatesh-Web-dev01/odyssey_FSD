@@ -142,7 +142,7 @@ Key Capabilities at a Glance
 
 | Capability | Description |
 
-| **🧠 AI Itinerary Engine** | Rapid multi-day itinerary generation tuned to budgets and user interests. |
+
 | **🗺️ Map Route Visualization** | Visual route calculation and pin placement for daily activities. |
 | **💬 Conversational Assistant** | In-app AI chat for quick plan adjustments and local insights. |
 | **💰 Budget Tracking** | Clear breakdown of estimated costs (stay, travel, food, events). |
