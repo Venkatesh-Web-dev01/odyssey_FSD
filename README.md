@@ -146,7 +146,7 @@ Key Capabilities at a Glance
 
 
 
-| **📅 Google Calendar Sync** | One-click integration to sync itineraries directly with personal schedules. |
+
 | **📄 Offline PDF Export** | Easily export clean, printable PDF documents for offline travel. |
 
 How to Install Node.js & JavaScript Runtime
