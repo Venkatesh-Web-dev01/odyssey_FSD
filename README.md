@@ -48,7 +48,6 @@ Budget & Exports: BudgetSummary.jsx calculates expenses, while pdfService.js all
 
 
 
-💰 Budget Tracker: Keep track of estimated costs across accommodation, travel, food, and activities.
 
 📅 Calendar Sync: Directly sync generated itineraries to Google Calendar.
 
