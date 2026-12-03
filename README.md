@@ -51,9 +51,6 @@ Budget & Exports: BudgetSummary.jsx calculates expenses, while pdfService.js all
 
 
 
-📄 PDF Export: Generate downloadable, print-friendly PDF itineraries.
-
-
 
     ## 🤖 Advanced AI Architecture & Data Flow
 
