@@ -43,16 +43,7 @@ Budget & Exports: BudgetSummary.jsx calculates expenses, while pdfService.js all
 </dl>
 
 
-✨ Features
-
-
-
-
-
-
-
-
-    ## 🤖 Advanced AI Architecture & Data Flow
+   ## 🤖 Advanced AI Architecture & Data Flow
 
 ```text
 ┌────────────────────────────────────────────────────────────────────────────────────────┐
