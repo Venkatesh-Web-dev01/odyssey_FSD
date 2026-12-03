@@ -46,7 +46,7 @@ Budget & Exports: BudgetSummary.jsx calculates expenses, while pdfService.js all
 ✨ Features
 
 
-💬 Interactive AI Chat: Fine-tune itinerary details dynamically through an in-app chat widget.
+
 
 💰 Budget Tracker: Keep track of estimated costs across accommodation, travel, food, and activities.
 
