@@ -49,7 +49,7 @@ Budget & Exports: BudgetSummary.jsx calculates expenses, while pdfService.js all
 
 
 
-📅 Calendar Sync: Directly sync generated itineraries to Google Calendar.
+
 
 📄 PDF Export: Generate downloadable, print-friendly PDF itineraries.
 
