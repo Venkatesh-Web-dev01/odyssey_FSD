@@ -44,7 +44,7 @@ Budget & Exports: BudgetSummary.jsx calculates expenses, while pdfService.js all
 
 
 ✨ Features
-🧠 AI-Driven Itinerary Generation: Fast, personalized multi-day trip itineraries tailored to user preferences.
+
 
 🗺️ Interactive Map Navigation: Geocoding and location plotting for seamless navigation between destinations.
 
