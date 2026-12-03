@@ -45,7 +45,6 @@ Budget & Exports: BudgetSummary.jsx calculates expenses, while pdfService.js all
 
    ## 🤖 Advanced AI Architecture & Data Flow
 
-```text
 ┌────────────────────────────────────────────────────────────────────────────────────────┐
 │                                   CLIENT LAYER (React + Vite)                          │
 │                                                                                        │
@@ -112,7 +111,8 @@ Backend & service files: .js (api.js, calendarService.js, database.js, errorHand
 
 
 
-Key Capabilities at a Glance
+Key Capabilities at a Glance:
+
 🧠 AI Itinerary Engine: Rapid multi-day itinerary generation tuned to budgets and user interests.
 
 🗺️ Interactive Map Route Visualization: Visual route calculation and pin placement for daily activities.
@@ -126,7 +126,8 @@ Key Capabilities at a Glance
 📄 Offline PDF Export: Easily export clean, printable PDF documents for offline travel.
 
 
-How to Install Node.js & JavaScript Runtime
+How to Install Node.js & JavaScript Runtime:
+
 To run and develop the JavaScript codebase locally, install Node.js (which includes npm, the Node package manager):
 
 1. Download Node.js: Get the current Long-Term Support (LTS) release from the official Node.js website, or install it via your OS package manager / version manager (nvm on macOS/Linux, nvm-windows or winget on Windows).
