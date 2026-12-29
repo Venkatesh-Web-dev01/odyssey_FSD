@@ -150,3 +150,4 @@ npm install
 
 3.Start the backend and frontend:package.json scripts.Check package.json (and any variant package*.json files in the root—notice there are multiple index*.js and package*.json uploads) to see which start/dev scripts are wired up, then launch the server and Vite client.Verification: The API health route (healthRoutes.js) responds and the Vite dev URL loads in Chrome.
 
+4.Test the core workflows:End-to-end check.Create a trip via TripForm.jsx to verify itineraryAIService.js, inspect pins/routes in MapView.jsx, tweak a plan in ChatPanel.jsx, check BudgetSummary.jsx, and test pdfService.js and calendarService.js.Verification: A generated itinerary persists across refreshes and exports/syncs cleanly.
