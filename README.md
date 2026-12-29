@@ -142,3 +142,6 @@ npm -v
 
 Bash
 npm install
+
+ AFTER INSTALLATION YOU CAN DO:
+ 
