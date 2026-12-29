@@ -148,3 +148,5 @@ npm install
 
 2.Prepare the database:migrations.js / database.js.Ensure PostgreSQL or MongoDB is running (per database.js), then run your database setup/migration script from migrations.js if your repo has a script for it.Verification: The database connection succeeds without ECONNREFUSED or auth errors.
 
+3.Start the backend and frontend:package.json scripts.Check package.json (and any variant package*.json files in the root—notice there are multiple index*.js and package*.json uploads) to see which start/dev scripts are wired up, then launch the server and Vite client.Verification: The API health route (healthRoutes.js) responds and the Vite dev URL loads in Chrome.
+
