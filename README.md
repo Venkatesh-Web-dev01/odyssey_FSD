@@ -145,3 +145,6 @@ npm install
 
  AFTER INSTALLATION YOU CAN DO:
  1.Set up environment variables:Before first run.Copy env.example (or env (5).example) to .env and fill in your AI API key, geocoding/maps key, database connection string, and Google Calendar credentials.Verification: A .env file exists in your project root with non-empty values for required keys.
+
+2.Prepare the database:migrations.js / database.js.Ensure PostgreSQL or MongoDB is running (per database.js), then run your database setup/migration script from migrations.js if your repo has a script for it.Verification: The database connection succeeds without ECONNREFUSED or auth errors.
+
