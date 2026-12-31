@@ -156,4 +156,6 @@ npm install
 Core Capabilities:
 1.AI itinerary generation: Collects destination, dates, budget, and preferences via TripForm.jsx and sends them through itineraryAIService.js to build a multi-day plan.
 
-2.
+2.Interactive mapping & routing: Uses MapView.jsx and geocodingService.js to place markers and calculate routes for daily stops.
+
+3.
