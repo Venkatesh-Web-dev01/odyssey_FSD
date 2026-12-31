@@ -160,4 +160,4 @@ Core Capabilities:
 
 3.Conversational adjustments: Lets users tweak plans or ask for local recommendations in real time via ChatPanel.jsx.
 
-4.
+4.Budgeting, PDFs & calendar sync: Summarizes expenses in BudgetSummary.jsx, exports offline-ready documents via pdfService.js, and syncs events through calendarService.js.
