@@ -158,4 +158,6 @@ Core Capabilities:
 
 2.Interactive mapping & routing: Uses MapView.jsx and geocodingService.js to place markers and calculate routes for daily stops.
 
-3.
+3.Conversational adjustments: Lets users tweak plans or ask for local recommendations in real time via ChatPanel.jsx.
+
+4.
